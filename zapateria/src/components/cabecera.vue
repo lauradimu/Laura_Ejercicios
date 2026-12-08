@@ -1,5 +1,5 @@
 <script setup>
-defineEmits(['abrir-modelos'])
+defineEmits(['abrir-modelos']);
 </script>
 
 <template>

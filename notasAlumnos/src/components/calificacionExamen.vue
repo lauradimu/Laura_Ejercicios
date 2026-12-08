@@ -8,10 +8,10 @@ const props = defineProps({
   },
 })
 
-const emit = defineEmits(['actualizacionNota'])
+defineEmits(['actualizacionNota']);
 
 function cambiarNota(event) {
-  emit('actualizacionNota', Number(event.target.value))
+  $emit('actualizacionNota', Number(event.target.value));
 }
 </script>
 

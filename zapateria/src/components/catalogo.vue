@@ -42,7 +42,7 @@ const modelos = [
 </script>
 
 <template>
-    <div v-if="visible" class="fondo" @click.self="$emit('cerrar')">
+    <div v-if="visible===true" class="fondo" @click.self="$emit('cerrar')">
         <article class="catalogo">
             <header class="cab-mod">
                 <div>
